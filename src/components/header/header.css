@@ -1,0 +1,406 @@
+@import url("https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&display=swap");
+
+:root {
+  font-family: "Cinzel Decorative", cursive;
+  font-size: 12px;
+}
+
+.header-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 0px;
+  gap: 60px;
+  width: 100%;
+  height: 40px;
+  border-radius: 50px;
+  position: fixed !important;
+  top: 0px;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  flex-wrap: wrap;
+  margin-bottom: 50px;
+  transition: transform 0.3s ease-in-out;
+}
+
+.header-container.visible {
+  transform: translateY(0);
+}
+
+.header-container.hidden {
+  transform: translateY(-100px);
+}
+
+.middle-nav-container {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 10px;
+  padding-right: 20px;
+  padding-left: 20px;
+  border: 1px solid rgba(129, 128, 126, 0.836);
+  border-radius: 60px;
+  height: 55px;
+  width: 800px;
+  color: rgb(255, 189, 24);
+  font-weight: 500;
+  font-size: 18px;
+  background-color: rgb(0, 0, 0);
+  background-image: linear-gradient(60deg, #1c1f22 0%, #070808 100%);
+  box-shadow: 0 10px 14px rgba(214, 46, 46, 0.158);
+  transition: all 0.2s ease-in-out;
+}
+
+.header-container:hover .logo-pharo {
+  scale: 1.001;
+}
+
+.header-container:hover .middle-nav-container {
+  color: goldenrod;
+}
+
+.middle-nav-container:hover {
+  border: 1px solid rgb(153, 152, 151);
+  background-image: linear-gradient(to right, #434343 0%, black 100%);
+  box-shadow: 0px 3px 9px 2px rgba(218, 148, 18, 0.438);
+  /* scale: 1.02; */
+}
+
+.middle-nav-container span {
+  cursor: pointer;
+  transition: all 0.1s ease-in-out;
+  text-shadow: 0px 0px 5px rgba(3, 116, 3, 0.692);
+  white-space: nowrap;
+}
+
+.middle-nav-container span:hover {
+  color: goldenrod;
+  /* scale: 0.94; */
+}
+
+.logo-pharo {
+  width: 89px;
+  height: 85px;
+  transition: all 0.3s ease-in-out;
+}
+
+.logo-pharo:hover {
+  /* filter: drop-shadow(10px 10px 10em #000000); */
+  /* scale: 1.2; */
+}
+
+.middle-nav-container span:hover {
+  scale: 1.1;
+  font-weight: 600;
+  color: rgb(219, 219, 219);
+}
+
+.beetle-logo {
+  height: 55px;
+  width: 60px;
+  margin-right: -20px;
+}
+
+.flag-one {
+  height: 28px;
+  width: 50px;
+  border-radius: 0px;
+  box-shadow: 0px 0px 10px rgba(255, 255, 255, 0.5);
+  cursor: pointer;
+  margin-left: 15px;
+}
+
+.flag-one:hover {
+  box-shadow: 0px 0px 20px rgba(255, 255, 255, 0.8);
+  transform: scale(1.05);
+}
+
+/* Mobile Header Left Section */
+.mobile-header-left {
+  display: none;
+  align-items: center;
+  gap: 15px;
+}
+
+/* Desktop Logo */
+.desktop-logo {
+  display: block;
+}
+
+/* Mobile Logo */
+.mobile-logo {
+  display: none;
+}
+
+/* Hamburger Menu Styles */
+.hamburger-menu {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+  padding: 8px;
+  z-index: 1001;
+  background: rgba(0, 0, 0, 0.8);
+  border-radius: 6px;
+  border: 1px solid rgba(129, 128, 126, 0.5);
+  transition: all 0.3s ease-in-out;
+}
+
+.hamburger-menu:hover {
+  background: rgba(0, 0, 0, 0.9);
+  border-color: rgba(218, 165, 32, 0.5);
+}
+
+.hamburger-line {
+  width: 22px;
+  height: 2px;
+  background-color: goldenrod;
+  margin: 2px 0;
+  transition: all 0.3s ease-in-out;
+  border-radius: 1px;
+}
+
+.hamburger-line.open:nth-child(1) {
+  transform: rotate(45deg) translate(4px, 4px);
+}
+
+.hamburger-line.open:nth-child(2) {
+  opacity: 0;
+}
+
+.hamburger-line.open:nth-child(3) {
+  transform: rotate(-45deg) translate(6px, -5px);
+}
+
+/* Mobile Navigation Panel */
+.mobile-nav-panel {
+  position: fixed;
+  top: 80px;
+  left: 20px;
+  width: 250px;
+  background: linear-gradient(135deg, #1c1f22 0%, #070808 100%);
+  border: 2px solid goldenrod;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.8);
+  z-index: 9999;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(-20px) scale(0.9);
+  transition: all 0.3s ease-in-out;
+  backdrop-filter: blur(10px);
+}
+
+.mobile-nav-panel.open {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0) scale(1);
+}
+
+.mobile-nav-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 20px;
+  border-bottom: 1px solid rgba(129, 128, 126, 0.3);
+  background: rgba(0, 0, 0, 0.3);
+  border-radius: 13px 13px 0 0;
+}
+
+.mobile-nav-title {
+  color: goldenrod;
+  font-size: 16px;
+  font-weight: 600;
+  text-shadow: 0px 0px 5px rgba(3, 116, 3, 0.952);
+}
+
+.mobile-close-btn {
+  color: goldenrod;
+  font-size: 24px;
+  cursor: pointer;
+  width: 30px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  transition: all 0.2s ease-in-out;
+  background: rgba(0, 0, 0, 0.3);
+}
+
+.mobile-close-btn:hover {
+  background-color: rgba(218, 165, 32, 0.2);
+  transform: scale(1.1);
+}
+
+.mobile-nav-items {
+  padding: 15px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.mobile-nav-items span {
+  color: goldenrod;
+  font-size: 16px;
+  font-weight: 500;
+  padding: 12px 20px;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+  text-shadow: 0px 0px 5px rgba(3, 116, 3, 0.952);
+  border-left: 3px solid transparent;
+}
+
+.mobile-nav-items span:hover {
+  background-color: rgba(218, 165, 32, 0.1);
+  border-left-color: goldenrod;
+  color: rgb(219, 219, 219);
+  transform: translateX(5px);
+}
+
+.mobile-nav-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 20px;
+  border-top: 1px solid rgba(129, 128, 126, 0.3);
+  background: rgba(0, 0, 0, 0.3);
+  border-radius: 0 0 13px 13px;
+}
+
+.mobile-beetle {
+  height: 25px;
+  width: 30px;
+}
+
+.mobile-flag {
+  height: 15px;
+  width: 25px;
+  border-radius: 2px;
+  box-shadow: 0px 0px 8px rgba(255, 255, 255, 0.3);
+}
+
+/* Responsive design for tablets */
+@media (max-width: 768px) {
+  .header-container {
+    gap: 30px;
+    padding: 8px;
+  }
+
+  .middle-nav-container {
+    width: 90%;
+    max-width: 500px;
+    gap: 15px;
+    padding: 15px;
+    font-size: 16px;
+  }
+
+  .logo-pharo {
+    width: 70px;
+    height: 66px;
+  }
+
+  .beetle-logo {
+    height: 45px;
+    width: 50px;
+  }
+
+  .flag-one {
+    height: 24px;
+    width: 42px;
+  }
+}
+
+/* Responsive design for mobile devices */
+@media (max-width: 480px) {
+  .header-container {
+    justify-content: space-between;
+    gap: 15px;
+    height: auto;
+    padding: 10px 15px;
+  }
+
+  /* Show mobile header left section */
+  .mobile-header-left {
+    display: flex;
+  }
+
+  /* Hide desktop logo on mobile */
+  .desktop-logo {
+    display: none;
+  }
+
+  /* Show mobile logo on mobile */
+  .mobile-logo {
+    display: block;
+  }
+
+  /* Hide desktop navigation on mobile */
+  .desktop-nav {
+    display: none;
+  }
+
+  /* Show hamburger menu on mobile */
+  .hamburger-menu {
+    display: flex;
+  }
+
+  .logo-pharo {
+    width: 60px;
+    height: 56px;
+  }
+
+  .flag-one {
+    height: 20px;
+    width: 35px;
+    margin-left: 0;
+  }
+
+  /* Adjust mobile nav panel position */
+  .mobile-nav-panel {
+    top: 70px;
+    left: 15px;
+    width: 220px;
+  }
+}
+
+/* Extra small mobile devices */
+@media (max-width: 320px) {
+  .header-container {
+    gap: 10px;
+    padding: 8px 10px;
+  }
+
+  .mobile-header-left {
+    gap: 10px;
+  }
+
+  .logo-pharo {
+    width: 50px;
+    height: 47px;
+  }
+
+  .hamburger-menu {
+    padding: 6px;
+  }
+
+  .hamburger-line {
+    width: 20px;
+    height: 2px;
+  }
+
+  .flag-one {
+    height: 18px;
+    width: 30px;
+  }
+
+  .mobile-nav-panel {
+    top: 65px;
+    left: 10px;
+    width: 200px;
+  }
+
+  .mobile-nav-items span {
+    font-size: 14px;
+    padding: 10px 15px;
+  }
+}
