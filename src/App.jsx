@@ -1,23 +1,23 @@
+import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
 import "./App.css";
-import Header from "./components/header/Header";
-import wallpaper from "./assets/images/main.jpg";
-import Content from "./components/content/Content";
-// import  ManagementBar  from "./components/searchBar/ManagementBar";
+
+// Import page components
+import Home from './pages/Home';
+import Destination from './pages/Destination';
+import Journal from './pages/Journal';
+import Gallery from './pages/Gallery';
 
 function App() {
   return (
-    <>
-   
-    <div className="MainContainer">
-      <img src={wallpaper} className="background-image" alt="" />
-      <Header />
-       <Content />
-        {/* <ManagementBar /> */}
-     
-    </div>
-   
-     </>
-  );
+    <Router>
+      <Routes>
+        <Route path="/" element={<Home />} />
+        <Route path="/destination" element={<Destination />} />
+        <Route path="/journal" element={<Journal />} />
+        <Route path="/gallery" element={<Gallery />} />
+      </Routes>
+    </Router>
+);
 }
 
 export default App;

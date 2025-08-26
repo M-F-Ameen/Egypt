@@ -13,7 +13,7 @@ const WelcomeCard = () => {
     { src: firstImage, alt: "Ancient Egyptian Temple" },
     { src: secondImage, alt: "The Great Pyramids" },
     { src: thirdImage, alt: "Nile River Journey" },
-    { src: fourthImage, alt: "Modern Egypt" }
+    { src: fourthImage, alt: "Modern Egypt" },
   ];
 
   useEffect(() => {
@@ -36,11 +36,11 @@ const WelcomeCard = () => {
             <img
               src={images[currentImageIndex].src}
               alt={images[currentImageIndex].alt}
-              className={`welcome-image ${isVisible ? 'visible' : 'hidden'}`}
+              className={`welcome-image ${isVisible ? "visible" : "hidden"}`}
             />
             <div className="welcome-image-overlay"></div>
           </div>
-          
+
           <div className="welcome-content">
             <div className="welcome-header">
               <h1 className="welcome-title">
@@ -54,15 +54,17 @@ const WelcomeCard = () => {
 
             <div className="welcome-description">
               <p className="welcome-text">
-                Embark on an extraordinary journey through the land of pharaohs, where ancient wonders 
-                meet modern marvels. Our Egypt Travel Journal is your personal guide to discovering 
-                the most breathtaking destinations, from the majestic pyramids of Giza to the mystical 
-                temples of Luxor.
+                Embark on an extraordinary journey through the land of pharaohs,
+                where ancient wonders meet modern marvels. Our Egypt Travel
+                Journal is your personal guide to discovering the most
+                breathtaking destinations, from the majestic pyramids of Giza to
+                the mystical temples of Luxor.
               </p>
 
               <p className="welcome-text-secondary">
-                Click on any destination card below to explore detailed information, view interactive maps, 
-                and uncover the fascinating stories behind each location. Let us guide you through the 
+                Click on any destination card below to explore detailed
+                information, view interactive maps, and uncover the fascinating
+                stories behind each location. Let us guide you through the
                 timeless beauty of Egypt's most remarkable places.
               </p>
             </div>

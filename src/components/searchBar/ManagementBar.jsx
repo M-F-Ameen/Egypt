@@ -25,7 +25,7 @@ function ManagementBar() {
         <Search size={16} className="search-icon" />
         <input
           type="text"
-        placeholder="Search...  𓀀 𓂀 𓆣 𓅓 𓏏 𓎛 𓈖 𓉔 𓎡 𓊃 𓋴 𓐍 𓁹  𓎛 𓈖 𓉔 𓎡 𓊃 𓋴 𓐍 𓁹 𓆑 𓃀 𓇋𓆑 𓃀 𓇋 𓎛 𓈖 𓉔 𓎡 𓊃 𓋴 𓐍 𓁹 𓆑 𓃀 𓇋"
+        placeholder="Search...  𓀀 𓂀 𓆣 𓅓 𓏏 𓎛 𓈖 𓉔 𓎡 𓊃 𓋴 𓐍 𓁹  𓎛 𓈖 𓉔 𓎡 𓊃 𓋴 𓐍 𓁹 𓆑 𓃀 𓇋𓆑 𓃀 𓇋 𓃀 𓇋"
           value={searchQuery}
           onChange={(e) => setSearchQuery(e.target.value)}
           className="search-input noto-sans-egyptian-hieroglyphs-regular"
